@@ -30,7 +30,7 @@ await main();
 */
 
 //MULTI-TURN CONVERSTAIONS
-//-->it will maintian history but u have to manually type the qsn.
+//-->it will maintain history but u have to manually type the qsn.
 async function main() {
   const chat = ai.chats.create({
     model: "gemini-3-flash-preview",
