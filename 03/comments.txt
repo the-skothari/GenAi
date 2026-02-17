@@ -1,0 +1,6 @@
+first version we have to maintain history ourself.
+
+multi-turn -> dont have to maintain history but manually give qsn to modal
+
+to implement that modal will pick qsns form console we have to download readline sync
+  npm uninstall readline-sync

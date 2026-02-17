@@ -1,0 +1,8 @@
+# ignore env files everywhere
+.env
+**/.env
+
+# allow example
+!.env.example
+
+node_modules
